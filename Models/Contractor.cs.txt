@@ -1,0 +1,27 @@
+using System;
+
+namespace ContractorApp.Models
+{
+    public class Contractor
+    {
+        public string Name { get; set; }
+        public int ContractorNumber { get; set; }
+        public DateTime StartDate { get; set; }
+
+        // Default constructor
+        public Contractor() { }
+
+        // Parameterized constructor
+        public Contractor(string name, int contractorNumber, DateTime startDate)
+        {
+            Name = name;
+            ContractorNumber = contractorNumber;
+            StartDate = startDate;
+        }
+
+        public override string ToString()
+        {
+            return $"Name: {Name}, ID: {ContractorNumber}, Start Date: {StartDate.ToShortDateString()}";
+        }
+    }
+}
