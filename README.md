@@ -1,13 +1,28 @@
 # Contractor-Subcontractor-System
 OOP C# project demonstrating inheritance, constructors, and pay calculation with shift differential.
 
-## Project Structure
+## Overview
+This project demonstrates object-oriented programming using inheritance in C#.
 
-### Main Application (Multi-file version)
-- Located in root folder
+## Features
+- Contractor base class
+- Subcontractor derived class
+- Pay calculation with 3% night shift differential
+- Multiple subcontractor support
+
+## Structure
+
+### Multi-file version
+- Located in root
 - Uses Models and Services folders
-- Demonstrates object-oriented design
 
-### Single File Version
+### Single-file version
 - Located in SingleFileVersion/
-- Simplified for quick execution in online environments
+- Runs in online compilers
+
+## How to Run
+Multi-file:
+dotnet run
+
+Single-file:
+Use OnlineGDB or any C# compiler
